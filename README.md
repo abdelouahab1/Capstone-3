@@ -62,7 +62,7 @@ The report contains two pages:
 ## Project Deliverables
 
 - Power BI report: `Emporium_East_Region_Analysis.pbix`
-- Presentation: 
+- Presentation: https://yearuptemp-my.sharepoint.com/:p:/g/personal/abendanoune_my_yearupunited_org/IQD_7BpapBLnRqcaATfgRLusAaLE6ZrczFANDlPoTHNZIYQ?e=xt5Ahe 
 - Project walkthrough video:
 
 ## Author
