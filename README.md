@@ -31,8 +31,10 @@ The analysis focuses exclusively on the **East Region**, covering New York and C
 ```text
 Capstone_3/
 ├── Data/
-├── PowerBI/
-├── Presentation/
+|        ├── Capstone3_Sample_Sales.xlsx
+|        └── book list.txt
+├── Bendanoune_Capstone3.pbix
+├── Emporium_East_Region_Presentation.pptx
 └── README.md
 ```
 
@@ -61,9 +63,11 @@ The report contains two pages:
 
 ## Project Deliverables
 
-- Power BI report: `Emporium_East_Region_Analysis.pbix`
-- Presentation: https://yearuptemp-my.sharepoint.com/:p:/g/personal/abendanoune_my_yearupunited_org/IQD_7BpapBLnRqcaATfgRLusAaLE6ZrczFANDlPoTHNZIYQ?e=xt5Ahe 
-- Project walkthrough video:
+- Power BI report: `Bendanoune_Capstone3.pbix`
+- 
+- Presentation: https://yearuptemp-my.sharepoint.com/:p:/g/personal/abendanoune_my_yearupunited_org/IQD_7BpapBLnRqcaATfgRLusAaLE6ZrczFANDlPoTHNZIYQ?e=xt5Ahe
+
+- Project walkthrough video:  https://yearuptemp-my.sharepoint.com/:v:/g/personal/abendanoune_my_yearupunited_org/IQCz7FccOo9pRYIsXdqqersoAdAml71Ilr57PK4NgSjPI4E?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=HZDBSH
 
 ## Author
 
